@@ -17,10 +17,10 @@ int main() {
         dechiffrer(fichierChiffre, fichierDechiffre, cle);
 
         if (cle == 0) {
-            cout << "Clé nulle : aucun fichier de sortie produit." << endl;
+            cout << "Cle nulle : aucun fichier de sortie produit." << endl;
         } else {
-            cout << "Texte chiffré enregistré dans " << fichierChiffre << "." << endl;
-            cout << "Texte déchiffré enregistré dans " << fichierDechiffre << "." << endl;
+            cout << "Texte chiffre enregistre dans " << fichierChiffre << "." << endl;
+            cout << "Texte dechiffre enregistre dans " << fichierDechiffre << "." << endl;
         }
     } catch (const exception &e) {
         cerr << e.what() << endl;
