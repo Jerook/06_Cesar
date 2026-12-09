@@ -7,9 +7,9 @@
 using namespace std;
 
 int main() {
-    const string fichierClair = "fichiers_txt/clair.txt";
-    const string fichierChiffre = "fichiers_txt/chiffre.txt";
-    const string fichierDechiffre = "fichiers_txt/dechiffre.txt";
+    const string fichierClair = "../fichiers_txt/clair.txt";
+    const string fichierChiffre = "../fichiers_txt/chiffre.txt";
+    const string fichierDechiffre = "../fichiers_txt/dechiffre.txt";
     const int cle = 3;
 
     try {
