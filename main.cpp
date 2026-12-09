@@ -7,18 +7,22 @@
 using namespace std;
 
 int main() {
-    const string fichierClair = "clair.txt";
-    const string fichierChiffre = "chiffre.txt";
-    const string fichierDechiffre = "dechiffre.txt";
+    const string fichierClair = "fichiers_txt/clair.txt";
+    const string fichierChiffre = "fichiers_txt/chiffre.txt";
+    const string fichierDechiffre = "fichiers_txt/dechiffre.txt";
+    const int cle = 3;
 
     try {
-        chiffrer(fichierClair, fichierChiffre);
-        cout << "Texte chiffré enregistré dans " << fichierChiffre << "." << endl;
+        chiffrer(fichierClair, fichierChiffre, cle);
+        dechiffrer(fichierChiffre, fichierDechiffre, cle);
 
-        dechiffrer(fichierChiffre, fichierDechiffre);
-        cout << "Texte déchiffré enregistré dans " << fichierDechiffre << "." << endl;
-    }
-    catch (const runtime_error& e) {
+        if (cle == 0) {
+            cout << "Clé nulle : aucun fichier de sortie produit." << endl;
+        } else {
+            cout << "Texte chiffré enregistré dans " << fichierChiffre << "." << endl;
+            cout << "Texte déchiffré enregistré dans " << fichierDechiffre << "." << endl;
+        }
+    } catch (const exception &e) {
         cerr << e.what() << endl;
         return 1;
     }
